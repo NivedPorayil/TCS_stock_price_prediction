@@ -81,7 +81,7 @@ The model forecasted future prices for the next 30 days, projecting plausible tr
 
 ## 📸 Example Outputs
 
-Below are sample screenshots from the project that illustrate the actual vs predicted stock prices and the forecast for the next 30 days. Once you add the images to your repository, replace the paths accordingly.
+Below are sample screenshots from the project that illustrate the actual vs predicted stock prices and the forecast for the next 30 days.
 
 ![Actual vs Predicted Plot](images/actual_vs_predicted.png)
 
@@ -139,4 +139,5 @@ This project is open for educational and personal use. Please give credit if you
 *Aspiring Data Scientist | Machine Learning Enthusiast*
 
 ---
+
 
